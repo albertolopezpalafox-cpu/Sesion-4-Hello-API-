@@ -1,0 +1,17 @@
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/bin/Debug/net8.0/HelloApi.Infrastructure.deps.json
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/bin/Debug/net8.0/HelloApi.Infrastructure.dll
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/bin/Debug/net8.0/HelloApi.Infrastructure.pdb
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/bin/Debug/net8.0/HelloApi.Application.dll
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/bin/Debug/net8.0/HelloApi.Domain.dll
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/bin/Debug/net8.0/HelloApi.Application.pdb
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/bin/Debug/net8.0/HelloApi.Domain.pdb
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/HelloApi.Infrastructure.csproj.AssemblyReference.cache
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/HelloApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/HelloApi.Infrastructure.AssemblyInfoInputs.cache
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/HelloApi.Infrastructure.AssemblyInfo.cs
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/HelloApi.Infrastructure.csproj.CoreCompileInputs.cache
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/HelloApi.ED36DBDF.Up2Date
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/HelloApi.Infrastructure.dll
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/refint/HelloApi.Infrastructure.dll
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/HelloApi.Infrastructure.pdb
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/Debug/net8.0/ref/HelloApi.Infrastructure.dll

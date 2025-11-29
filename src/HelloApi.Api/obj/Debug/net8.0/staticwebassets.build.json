@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "6Rtoz6+sNM3AySxPYGdaOAtNWkavNZWYts56UIjWYaM=",
+  "Source": "HelloApi.Api",
+  "BasePath": "_content/HelloApi.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

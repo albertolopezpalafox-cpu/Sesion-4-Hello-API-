@@ -1,0 +1,11 @@
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/bin/Debug/net8.0/HelloApi.Domain.deps.json
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/bin/Debug/net8.0/HelloApi.Domain.dll
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/bin/Debug/net8.0/HelloApi.Domain.pdb
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/Debug/net8.0/HelloApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/Debug/net8.0/HelloApi.Domain.AssemblyInfoInputs.cache
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/Debug/net8.0/HelloApi.Domain.AssemblyInfo.cs
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/Debug/net8.0/HelloApi.Domain.csproj.CoreCompileInputs.cache
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/Debug/net8.0/HelloApi.Domain.dll
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/Debug/net8.0/refint/HelloApi.Domain.dll
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/Debug/net8.0/HelloApi.Domain.pdb
+/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/Debug/net8.0/ref/HelloApi.Domain.dll

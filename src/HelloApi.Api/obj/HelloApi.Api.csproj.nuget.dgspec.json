@@ -1,0 +1,280 @@
+{
+  "format": 1,
+  "restore": {
+    "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Api/HelloApi.Api.csproj": {}
+  },
+  "projects": {
+    "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Api/HelloApi.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Api/HelloApi.Api.csproj",
+        "projectName": "HelloApi.Api",
+        "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Api/HelloApi.Api.csproj",
+        "packagesPath": "/root/.nuget/packages/",
+        "outputPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/root/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Application/HelloApi.Application.csproj": {
+                "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Application/HelloApi.Application.csproj"
+              },
+              "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj": {
+                "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj"
+              },
+              "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/HelloApi.Infrastructure.csproj": {
+                "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/HelloApi.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.22, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Application/HelloApi.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Application/HelloApi.Application.csproj",
+        "projectName": "HelloApi.Application",
+        "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Application/HelloApi.Application.csproj",
+        "packagesPath": "/root/.nuget/packages/",
+        "outputPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/root/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj": {
+                "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj",
+        "projectName": "HelloApi.Domain",
+        "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj",
+        "packagesPath": "/root/.nuget/packages/",
+        "outputPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/root/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/HelloApi.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/HelloApi.Infrastructure.csproj",
+        "projectName": "HelloApi.Infrastructure",
+        "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/HelloApi.Infrastructure.csproj",
+        "packagesPath": "/root/.nuget/packages/",
+        "outputPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/root/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Application/HelloApi.Application.csproj": {
+                "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Application/HelloApi.Application.csproj"
+              },
+              "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj": {
+                "projectPath": "/mnt/c/Users/alber/OneDrive/Escritorio/Cibersigeuridad/Sesion-4-Hello-API-/src/HelloApi.Domain/HelloApi.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
